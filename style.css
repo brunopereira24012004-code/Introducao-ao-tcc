@@ -1,0 +1,29 @@
+*{
+    font-family: sans-serif;
+    background-color: #D3D3D3;
+}
+
+h1{
+    color: black;
+    text-align: center;
+    border: 2px solid #FFF;
+    
+}
+
+h3{
+    color: black;
+    font-family: serif;
+    font-size: 20px;
+}
+
+.classe-01 {
+
+    text-align: center;
+    font-weight: bold;
+}
+
+#meu-id {
+
+    width: 400px;
+    height: 400px;
+}
